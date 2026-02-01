@@ -1,0 +1,2 @@
+echo "data/creditcard.csv" >> .gitignore
+git add .gitignore
